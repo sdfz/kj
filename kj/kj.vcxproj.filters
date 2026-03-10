@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{42d47d8f-ce19-4e9f-ac32-fa42d7ecf82a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdPartyLib">
+      <UniqueIdentifier>{a8d48dbe-a004-4639-bc1d-89f6ed4822a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdPartyLib\xml">
+      <UniqueIdentifier>{293348cf-38d6-4cc8-ae33-764ddbaf21fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdPartyLib\sqlite">
+      <UniqueIdentifier>{c1990e90-cd76-4b64-b4ae-778f2cfcf735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="qframeless">
+      <UniqueIdentifier>{4cba859d-8ca5-4a4d-9716-0a66080d5447}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="kj.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtMoc Include="kj.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <ClCompile Include="kj.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <QtUic Include="SettleAccounts.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="ReportForms.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="BooksOfAccounts.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="DateYM.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="Setting.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContractCreate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalObj.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UIChinaCity.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CityWid.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Account.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyLineEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AccountingSubject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AccountFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CreateCertificate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QueryCertificate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SettleAccounts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ReportForms.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BooksOfAccounts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdPartyLib\xml\pugixml.cpp">
+      <Filter>ThirdPartyLib\xml</Filter>
+    </ClCompile>
+    <ClCompile Include="SqliteObj.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyXml.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DateYM.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="qframeless\qframelessdialog.cpp">
+      <Filter>qframeless</Filter>
+    </ClCompile>
+    <ClCompile Include="qframeless\qframelesshelper.cpp">
+      <Filter>qframeless</Filter>
+    </ClCompile>
+    <ClCompile Include="qframeless\qframelessmainwindow.cpp">
+      <Filter>qframeless</Filter>
+    </ClCompile>
+    <ClCompile Include="qframeless\qframelesswidget.cpp">
+      <Filter>qframeless</Filter>
+    </ClCompile>
+    <ClCompile Include="qframeless\qshadowhelper.cpp">
+      <Filter>qframeless</Filter>
+    </ClCompile>
+    <ClCompile Include="Setting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="ContractCreate.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="UIChinaCity.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CityWid.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="Account.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="MyLineEdit.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AccountingSubject.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="AccountFile.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CreateCertificate.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="QueryCertificate.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="SettleAccounts.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="ReportForms.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="BooksOfAccounts.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="DateYM.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="qframeless\qframelessdialog.h">
+      <Filter>qframeless</Filter>
+    </QtMoc>
+    <QtMoc Include="qframeless\qframelesshelper.h">
+      <Filter>qframeless</Filter>
+    </QtMoc>
+    <QtMoc Include="qframeless\qframelessmainwindow.h">
+      <Filter>qframeless</Filter>
+    </QtMoc>
+    <QtMoc Include="qframeless\qframelesswidget.h">
+      <Filter>qframeless</Filter>
+    </QtMoc>
+    <QtMoc Include="qframeless\qshadowhelper.h">
+      <Filter>qframeless</Filter>
+    </QtMoc>
+    <QtMoc Include="Setting.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="ContractCreate.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CityWid.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="Account.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="AccountingSubject.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="AccountFile.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CreateCertificate.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="QueryCertificate.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GlobalObj.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdPartyLib\xml\pugiconfig.hpp">
+      <Filter>ThirdPartyLib\xml</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdPartyLib\xml\pugixml.hpp">
+      <Filter>ThirdPartyLib\xml</Filter>
+    </ClInclude>
+    <ClInclude Include="SqliteObj.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyXml.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdPartyLib\sqlite\sqlite3.h">
+      <Filter>ThirdPartyLib\sqlite</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="skin\image\logo.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="kj.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="kj.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+  </ItemGroup>
+</Project>

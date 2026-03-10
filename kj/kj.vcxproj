@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{72B9E79A-B748-4471-A278-0DAF34195D68}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">10.0.19041.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">10.0.19041.0</WindowsTargetPlatformVersion>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt_defaults.props')">
+    <Import Project="$(QtMsBuild)\qt_defaults.props" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
+    <QtInstall>5.14.2_msvc2017_64</QtInstall>
+    <QtModules>core;gui;widgets</QtModules>
+    <QtBuildConfig>debug</QtBuildConfig>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
+    <QtInstall>5.14.2_msvs2017__64_Static</QtInstall>
+    <QtModules>core;xml;gui;widgets</QtModules>
+    <QtBuildConfig>release</QtBuildConfig>
+    <QtPlugin>false</QtPlugin>
+  </PropertyGroup>
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') or !Exists('$(QtMsBuild)\qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <GenerateManifest>false</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>/utf-8</AdditionalOptions>
+      <AdditionalIncludeDirectories>.\qframeless\;.\xlnt\include\;.\x64\Release\uic\;.\ThirdPartyLib\sqlite\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>SQLITE_HAS_CODEC;MARKUP_STL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>.\xlnt\;.\ThirdPartyLib\sqlite\</AdditionalLibraryDirectories>
+      <AdditionalDependencies>xlnt.lib;sqlcipher64.lib;libcrypto.lib;libssl.lib;advapi32.lib;
+crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ClCompile>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ClCompile>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Account.cpp" />
+    <ClCompile Include="AccountFile.cpp" />
+    <ClCompile Include="AccountingSubject.cpp" />
+    <ClCompile Include="BooksOfAccounts.cpp" />
+    <ClCompile Include="CityWid.cpp" />
+    <ClCompile Include="ContractCreate.cpp" />
+    <ClCompile Include="CreateCertificate.cpp" />
+    <ClCompile Include="DateYM.cpp" />
+    <ClCompile Include="GlobalObj.cpp" />
+    <ClCompile Include="MyLineEdit.cpp" />
+    <ClCompile Include="MyXml.cpp" />
+    <ClCompile Include="qframeless\qframelessdialog.cpp" />
+    <ClCompile Include="qframeless\qframelesshelper.cpp" />
+    <ClCompile Include="qframeless\qframelessmainwindow.cpp" />
+    <ClCompile Include="qframeless\qframelesswidget.cpp" />
+    <ClCompile Include="qframeless\qshadowhelper.cpp" />
+    <ClCompile Include="QueryCertificate.cpp" />
+    <ClCompile Include="ReportForms.cpp" />
+    <ClCompile Include="Setting.cpp" />
+    <ClCompile Include="SettleAccounts.cpp" />
+    <ClCompile Include="SqliteObj.cpp" />
+    <ClCompile Include="ThirdPartyLib\xml\pugixml.cpp" />
+    <ClCompile Include="UIChinaCity.cpp" />
+    <QtUic Include="Account.ui" />
+    <QtUic Include="AccountFile.ui" />
+    <QtUic Include="AccountingSubject.ui" />
+    <QtUic Include="BooksOfAccounts.ui" />
+    <QtUic Include="CityWid.ui" />
+    <QtUic Include="ContractCreate.ui" />
+    <QtUic Include="CreateCertificate.ui" />
+    <QtUic Include="DateYM.ui" />
+    <QtUic Include="kj.ui" />
+    <QtMoc Include="kj.h" />
+    <ClCompile Include="kj.cpp" />
+    <ClCompile Include="main.cpp" />
+    <QtUic Include="QueryCertificate.ui" />
+    <QtUic Include="ReportForms.ui" />
+    <QtUic Include="Setting.ui" />
+    <QtUic Include="SettleAccounts.ui" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="ContractCreate.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="DateYM.h" />
+    <ClInclude Include="MyXml.h" />
+    <QtMoc Include="qframeless\qframelessdialog.h" />
+    <QtMoc Include="qframeless\qframelesshelper.h" />
+    <QtMoc Include="qframeless\qframelessmainwindow.h" />
+    <QtMoc Include="qframeless\qframelesswidget.h" />
+    <QtMoc Include="qframeless\qshadowhelper.h" />
+    <QtMoc Include="Setting.h" />
+    <ClInclude Include="SqliteObj.h" />
+    <ClInclude Include="ThirdPartyLib\sqlite\sqlite3.h" />
+    <ClInclude Include="ThirdPartyLib\xml\pugiconfig.hpp" />
+    <ClInclude Include="ThirdPartyLib\xml\pugixml.hpp" />
+    <QtMoc Include="BooksOfAccounts.h" />
+    <QtMoc Include="CityWid.h" />
+    <QtMoc Include="Account.h" />
+    <QtMoc Include="AccountingSubject.h" />
+    <QtMoc Include="AccountFile.h" />
+    <QtMoc Include="CreateCertificate.h" />
+    <ClInclude Include="GlobalObj.h" />
+    <QtMoc Include="MyLineEdit.h" />
+    <QtMoc Include="QueryCertificate.h" />
+    <QtMoc Include="ReportForms.h" />
+    <ClInclude Include="resource.h" />
+    <QtMoc Include="SettleAccounts.h" />
+    <QtMoc Include="UIChinaCity.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="kj.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="kj.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="skin\image\logo.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
+    <Import Project="$(QtMsBuild)\qt.targets" />
+  </ImportGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

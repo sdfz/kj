@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AccountingSubjectClass</class>
+ <widget class="QWidget" name="AccountingSubjectClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>340</width>
+    <height>230</height>
+   </rect>
+  </property>
+  <property name="focusPolicy">
+   <enum>Qt::ClickFocus</enum>
+  </property>
+  <property name="windowTitle">
+   <string>AccountingSubject</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#AccountingSubjectClass
+{
+	border: 1px solid rgb(77, 166, 58);
+	background-color: rgb(255, 255, 255);
+}
+
+</string>
+  </property>
+  <widget class="QTabWidget" name="tabWidget">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>1</y>
+     <width>320</width>
+     <height>184</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QTabWidget[TabWidgetType = CT4TabWidget]
+{
+    background-color: #FFFFFF;         /* tabbar右边区域颜色 需搭配Qt::WA_StyledBackground使用 */
+    border-top: 1px solid #E8E8E8;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget]::pane
+{
+    background-color: #05000000;
+    border-top: 1px solid #b7b7b7;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget]::tab-bar
+{
+    left: 1px;
+    border-top: 1px solid #E8E8E8;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar::tab
+{
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 14px;
+    color: #000000;
+    min-height:40;
+    min-width:30;
+    margin-left: 0px;
+    margin-right: 20px;
+    background-color: #FFFFFF;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar::tab:selected
+{ 
+    color:#07A962;
+    border-Bottom: 2px solid #07A962;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar:tab:hover
+{
+    border-Bottom: 2px solid #07A962;
+}</string>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <property name="TabWidgetType" stdset="0">
+    <string>CT4TabWidget</string>
+   </property>
+   <widget class="QWidget" name="tab_0">
+    <attribute name="title">
+     <string>全部</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget_0">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_1">
+    <attribute name="title">
+     <string>资产</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_2">
+    <attribute name="title">
+     <string>负债</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_3">
+    <attribute name="title">
+     <string>权益</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget_3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_4">
+    <attribute name="title">
+     <string>成本</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget_4">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_5">
+    <attribute name="title">
+     <string>损益</string>
+    </attribute>
+    <widget class="QListWidget" name="listWidget_5">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>10</y>
+       <width>320</width>
+       <height>126</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>190</y>
+     <width>320</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="text">
+    <string>增加</string>
+   </property>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>

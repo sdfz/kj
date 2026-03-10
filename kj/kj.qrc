@@ -1,0 +1,44 @@
+<RCC>
+    <qresource prefix="/kj"/>
+    <qresource prefix="/">
+        <file>skin/image/logo.png</file>
+        <file>skin/image/ComboBoxIcon.png</file>
+        <file>skin/image/右翻页.png</file>
+        <file>skin/image/左翻页.png</file>
+        <file>skin/image/BorderBar/black/close.png</file>
+        <file>skin/image/BorderBar/black/max_size.png</file>
+        <file>skin/image/BorderBar/black/min_size.png</file>
+        <file>skin/image/BorderBar/black/restore.png</file>
+        <file>skin/image/BorderBar/white/close.png</file>
+        <file>skin/image/BorderBar/white/max_size.png</file>
+        <file>skin/image/BorderBar/white/min_size.png</file>
+        <file>skin/image/BorderBar/white/restore.png</file>
+        <file>skin/image/公司.png</file>
+        <file>skin/image/g_search.png</file>
+        <file>skin/image/index_menu/bj.png</file>
+        <file>skin/image/index_menu/1.png</file>
+        <file>skin/image/index_menu/0.png</file>
+        <file>skin/image/index_menu/0_0.png</file>
+        <file>skin/image/index_menu/0_1.png</file>
+        <file>skin/image/CertificateImg/bodyLine.png</file>
+        <file>skin/image/CertificateImg/jie.png</file>
+        <file>skin/image/CertificateImg/xljt.png</file>
+        <file>skin/image/CertificateImg/dai.png</file>
+        <file>skin/image/ReturnIndex.png</file>
+        <file>skin/qss/skin.qss</file>
+        <file>skin/image/logo.ico</file>
+        <file>skin/image/wx.jpg</file>
+        <file>skin/image/结账.png</file>
+        <file>skin/image/已结账.png</file>
+        <file>skin/image/Account/0.png</file>
+        <file>skin/image/Account/1.png</file>
+        <file>skin/image/Account/_0.png</file>
+        <file>skin/image/Account/_1.png</file>
+        <file>skin/image/Account/_2.png</file>
+        <file>skin/image/Account/_3.png</file>
+        <file>skin/image/Account/_4.png</file>
+        <file>skin/image/Account/2.png</file>
+        <file>skin/image/Account/3.png</file>
+        <file>skin/image/Account/4.png</file>
+    </qresource>
+</RCC>

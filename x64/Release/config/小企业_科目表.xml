@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+	<AccountType type="资产">
+		<Node name="1001 库存现金" direction="借"/>
+		<Node name="1002 银行存款" direction="借"/>
+		<Node name="1012 其他货币资金" direction="借"/>
+		<Node name="1101 短期投资" direction="借">
+			<Node name="1101001 股票" direction="借"/>
+			<Node name="1101002 债券" direction="借"/>
+			<Node name="1101003 基金" direction="借"/>
+		</Node>
+		<Node name="1121 应收票据" direction="借"/>
+		<Node name="1122 应收账款" direction="借"/>
+		<Node name="1123 预付账款" direction="借"/>
+		<Node name="1131 应收股利" direction="借"/>
+		<Node name="1132 应收利息" direction="借"/>
+		<Node name="1221 其他应收款" direction="借"/>
+		<Node name="1401 材料采购" direction="借"/>
+		<Node name="1402 在途物资" direction="借"/>
+		<Node name="1403 原材料	" direction="借"/>
+		<Node name="1404 材料成本差异" direction="借"/>
+		<Node name="1405 库存商品" direction="借"/>
+		<Node name="1407 商品进销差价" direction="贷"/>
+		<Node name="1408 委托加工物资" direction="借"/>
+		<Node name="1411 周转材料" direction="借"/>
+		<Node name="1421 消耗性生物资产" direction="借"/>
+		<Node name="1501 长期债券投资" direction="借"/>
+		<Node name="1511 长期股权投资" direction="借"/>
+		<Node name="1601 固定资产" direction="借"/>
+		<Node name="1602 累计折旧" direction="贷"/>
+		<Node name="1604 在建工程" direction="借"/>
+		<Node name="1605 工程物资" direction="借"/>
+		<Node name="1606 固定资产清理" direction="借"/>
+		<Node name="1621 生产性生物资产" direction="借"/>
+		<Node name="1622 生产性生物资产累计折旧" direction="贷"/>
+		<Node name="1701 无形资产" direction="借"/>
+		<Node name="1702 累计摊销" direction="贷"/>
+		<Node name="1801 长期待摊费用" direction="借"/>
+		<Node name="1901 待处理财产损溢" direction="借"/>
+	</AccountType>
+	<AccountType type="负债">
+		<Node name="2001 短期借款" direction="贷"/>
+		<Node name="2201 应付票据" direction="贷"/>
+		<Node name="2202 应付账款" direction="贷"/>
+		<Node name="2203 预收账款" direction="贷"/>
+		<Node name="2211 应付职工薪酬" direction="贷"/>
+		<Node name="2221 应交税费" direction="贷">
+			<Node name="2221001 应交增值税" direction="贷">
+				<Node name="222100101 进项税额" direction="借"/>
+				<Node name="222100102 已交税金" direction="借"/>
+				<Node name="222100103 转出未交增值税" direction="借"/>
+				<Node name="222100104 减免税款" direction="借"/>
+				<Node name="222100105 销项税额" direction="贷"/>
+				<Node name="222100106 出口退税" direction="贷"/>
+				<Node name="222100107 进项税额转出" direction="贷"/>
+				<Node name="222100108 出口抵减内销产品应纳税额" direction="借"/>
+				<Node name="222100109 转出多交增值税" direction="贷"/>
+				<Node name="222100110 销项税额抵减" direction="借"/>
+			</Node>
+			<Node name="2221002 未交增值税" direction="贷"/>
+			<Node name="2221003 应交消费税" direction="贷"/>
+			<Node name="2221004 应交营业税" direction="贷"/>
+			<Node name="2221005 应交资源税" direction="贷"/>
+			<Node name="2221006 应交所得税" direction="贷"/>
+			<Node name="2221007 应交土地增值税" direction="贷"/>
+			<Node name="2221008 应交城市维护建设税" direction="贷"/>
+			<Node name="2221009 应交房产税" direction="贷"/>
+			<Node name="2221010 应交城镇土地使用税" direction="贷"/>
+			<Node name="2221011 应交车船使用税" direction="贷"/>
+			<Node name="2221012 应交个人所得税" direction="贷"/>
+			<Node name="2221013 教育费附加" direction="贷"/>
+			<Node name="2221014 地方教育费附加" direction="贷"/>
+			<Node name="2221015 矿产资源补偿费" direction="贷"/>
+			<Node name="2221016 排污费" direction="贷"/>
+			<Node name="2221017 印花税" direction="贷"/>
+			<Node name="2221018 预交增值税" direction="借"/>
+			<Node name="2221019 待抵扣进项税额" direction="借"/>
+			<Node name="2221020 待认证进项税额" direction="借"/>
+			<Node name="2221021 待转销项税额" direction="贷"/>
+			<Node name="2221022 增值税留抵税额" direction="借"/>
+			<Node name="2221023 简易计税" direction="贷"/>
+			<Node name="2221024 转让金融商品应交增值税" direction="贷"/>
+			<Node name="2221025 代扣代交增值税"/>
+			<Node name="2221026 应交增值税(小规模纳税人专用)" direction="贷"/>
+		</Node>
+		<Node name="2231 应付利息" direction="贷"/>
+		<Node name="2232 应付利润" direction="贷"/>
+		<Node name="2241 其他应付款" direction="贷"/>
+		<Node name="2401 递延收益" direction="贷"/>
+		<Node name="2501 长期借款" direction="贷"/>
+		<Node name="2701 长期应付款" direction="贷"/>
+	</AccountType>
+	<AccountType type="权益">
+		<Node name="3001 实收资本" direction="贷"/>
+		<Node name="3002 资本公积" direction="贷"/>
+		<Node name="3101 盈余公积" direction="贷">
+			<Node name="3101001 法定盈余公积" direction="贷"/>
+			<Node name="3101002 任意盈余公积" direction="贷"/>
+			<Node name="3101003 法定公益金" direction="贷"/>
+		</Node>
+		<Node name="3103 本年利润" direction="贷"/>
+		<Node name="3104 利润分配" direction="贷">
+			<Node name="3104001 其他转入" direction="贷"/>
+			<Node name="3104002 提取法定盈余公积" direction="贷"/>
+			<Node name="3104003 提取法定公益金" direction="贷"/>
+			<Node name="3104004 提取任意盈余公积" direction="贷"/>
+			<Node name="3104005 应付利润" direction="贷"/>
+			<Node name="3104006 未分配利润" direction="贷"/>
+		</Node>
+	</AccountType>
+	<AccountType type="成本">
+		<Node name="4001 生产成本" direction="借"/>
+		<Node name="4101 制造费用" direction="借"/>
+		<Node name="4301 研发支出" direction="借"/>
+		<Node name="4401 工程施工" direction="借"/>
+		<Node name="4403 机械作业" direction="借"/>
+	</AccountType>
+	<AccountType type="损益">
+		<Node name="5001 主营业务收入" direction="贷"/>
+		<Node name="5051 其他业务收入" direction="贷"/>
+		<Node name="5111 投资收益" direction="贷"/>
+		<Node name="5301 营业外收入" direction="贷">
+			<Node name="5301001 非流动资产处置净收益" direction="贷"/>
+			<Node name="5301002 政府补助" direction="贷"/>
+			<Node name="5301003 捐赠收益" direction="贷"/>
+			<Node name="5301004 盘盈收益" direction="贷"/>
+		</Node>
+		<Node name="5401 主营业务成本" direction="借"/>
+		<Node name="5402 其他业务成本" direction="借"/>
+		<Node name="5403 税金及附加" direction="借"/>
+		<Node name="5601 销售费用" direction="借">
+			<Node name="5601001 销售人员职工薪酬" direction="借"/>
+			<Node name="5601002 业务招待费" direction="借"/>
+			<Node name="5601003 修理费" direction="借"/>
+			<Node name="5601004 办公费" direction="借"/>
+			<Node name="5601005 水电费" direction="借"/>
+			<Node name="5601006 差旅费" direction="借"/>
+			<Node name="5601007 折旧费" direction="借"/>
+			<Node name="5601008 摊销费" direction="借"/>
+			<Node name="5601009 展览费" direction="借"/>
+			<Node name="5601010 商品维修费" direction="借"/>
+			<Node name="5601011 运输费" direction="借"/>
+			<Node name="5601012 装卸费" direction="借"/>
+			<Node name="5601013 包装费" direction="借"/>
+			<Node name="5601014 保险费" direction="借"/>
+			<Node name="5601015 广告费" direction="借"/>
+			<Node name="5601016 业务宣传费" direction="借"/>
+		</Node>
+		<Node name="5602 管理费用" direction="借">
+			<Node name="5602001 管理人员职工薪酬" direction="借"/>
+			<Node name="5602002 业务招待费" direction="借"/>
+			<Node name="5602003 修理费" direction="借"/>
+			<Node name="5602004 办公费" direction="借"/>
+			<Node name="5602005 水电费" direction="借"/>
+			<Node name="5602006 差旅费" direction="借"/>
+			<Node name="5602007 折旧费" direction="借"/>
+			<Node name="5602008 摊销费" direction="借"/>
+			<Node name="5602009 开办费" direction="借"/>
+			<Node name="5602010 研究费用" direction="借"/>
+			<Node name="5602011 咨询费" direction="借"/>
+			<Node name="5602012 长期待摊费用摊销" direction="借"/>
+		</Node>
+		<Node name="5603 财务费用" direction="借">
+			<Node name="5603001 利息费用" direction="借"/>
+			<Node name="5603002 手续费" direction="借"/>
+			<Node name="5603003 汇兑损益" direction="借"/>
+			<Node name="5603004 现金折扣" direction="借"/>
+		</Node>
+		<Node name="5711 营业外支出" direction="借">
+			<Node name="5711001 非流动资产处置净损失" direction="借"/>
+			<Node name="5711002 赞助支出" direction="借"/>
+			<Node name="5711003 捐赠支出" direction="借"/>
+			<Node name="5711004 盘亏损失" direction="借"/>
+			<Node name="5711005 坏账损失" direction="借"/>
+			<Node name="5711006 存货毁损报废损失" direction="借"/>
+			<Node name="5711007 无法收回的长期债券投资损失" direction="借"/>
+			<Node name="5711008 无法收回的长期股权投资损失" direction="借"/>
+			<Node name="5711009 自然灾害等不可抗力因素造成的损失" direction="借"/>
+			<Node name="5711010 税收滞纳金" direction="借"/>
+			<Node name="5711011 罚款支出" direction="借"/>
+		</Node>
+		<Node name="5801 所得税费用" direction="借"/>
+	</AccountType>
+</Root>

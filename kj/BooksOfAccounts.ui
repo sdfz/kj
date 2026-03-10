@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BooksOfAccountsClass</class>
+ <widget class="QWidget" name="BooksOfAccountsClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1114</width>
+    <height>759</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>BooksOfAccounts</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#BooksOfAccountsClass
+{
+	background-color: rgb(255, 255, 255);
+}</string>
+  </property>
+  <layout class="QHBoxLayout" name="horizontalLayout_2">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QTabWidget[TabWidgetType = CT4TabWidget]
+{
+    background-color: #FFFFFF;         /* tabbar右边区域颜色 需搭配Qt::WA_StyledBackground使用 */
+    border-top: 1px solid #E8E8E8;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget]::pane
+{
+    background-color: #05000000;
+    border-top: 1px solid #b7b7b7;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget]::tab-bar
+{
+    left: 1px;
+    border-top: 1px solid #E8E8E8;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar::tab
+{
+    font-family: &quot;Microsoft YaHei&quot;;
+    font-size: 14px;
+    color: #000000;
+    min-height:40;
+    min-width:100;
+    margin-left: 0px;
+    margin-right: 20px;
+    background-color: #FFFFFF;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar::tab:selected
+{ 
+    color:#07A962;
+    border-Bottom: 2px solid #07A962;
+}
+ 
+QTabWidget[TabWidgetType = CT4TabWidget] QTabBar:tab:hover
+{
+    border-Bottom: 2px solid #07A962;
+}</string>
+     </property>
+     <property name="currentIndex">
+      <number>2</number>
+     </property>
+     <property name="TabWidgetType" stdset="0">
+      <string>CT4TabWidget</string>
+     </property>
+     <widget class="QWidget" name="tab_1">
+      <property name="styleSheet">
+       <string notr="true">#tab_1
+{
+	background-color: rgb(255, 255, 255);
+}</string>
+      </property>
+      <attribute name="title">
+       <string>明细帐</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_5">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item row="1" column="0">
+        <widget class="QWidget" name="widget" native="true">
+         <layout class="QGridLayout" name="gridLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item row="0" column="1">
+           <widget class="QTreeView" name="treeView">
+            <property name="minimumSize">
+             <size>
+              <width>230</width>
+              <height>600</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>230</width>
+              <height>16777215</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QTableWidget" name="tableWidget_1">
+            <property name="minimumSize">
+             <size>
+              <width>840</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="horizontalScrollBarPolicy">
+             <enum>Qt::ScrollBarAlwaysOff</enum>
+            </property>
+            <property name="showGrid">
+             <bool>true</bool>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+            <property name="cornerButtonEnabled">
+             <bool>true</bool>
+            </property>
+            <attribute name="horizontalHeaderVisible">
+             <bool>false</bool>
+            </attribute>
+            <attribute name="horizontalHeaderDefaultSectionSize">
+             <number>108</number>
+            </attribute>
+            <attribute name="horizontalHeaderHighlightSections">
+             <bool>true</bool>
+            </attribute>
+            <attribute name="verticalHeaderVisible">
+             <bool>false</bool>
+            </attribute>
+            <column>
+             <property name="text">
+              <string>日期</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>凭证字号</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>科目</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>摘要</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>借方</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>贷方</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>方向</string>
+             </property>
+            </column>
+            <column>
+             <property name="text">
+              <string>余额</string>
+             </property>
+            </column>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QWidget" name="widget_1" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#widget_1
+{
+	background-color: rgb(255, 255, 255);
+}</string>
+         </property>
+         <widget class="QPushButton" name="pushButton_1">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>10</y>
+            <width>120</width>
+            <height>30</height>
+           </rect>
+          </property>
+          <property name="layoutDirection">
+           <enum>Qt::RightToLeft</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton
+{
+	background-color: rgb(255,255, 255); /* 设置背景颜色为红色 */
+	border: 1px solid #e3e3e3; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+	text-align: left;
+	padding: 10px; 
+	padding-left: 10px; 
+}
+
+QPushButton:hover
+{
+	background-color: rgb(216,216, 216); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}
+
+QPushButton:pressed 
+{
+	background-color: rgb(199,199, 199); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}</string>
+          </property>
+          <property name="text">
+           <string> PushButton</string>
+          </property>
+          <property name="icon">
+           <iconset>
+            <normalon>:/skin/image/CertificateImg/xljt.png</normalon>
+           </iconset>
+          </property>
+          <property name="iconSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+          <property name="autoRepeat">
+           <bool>false</bool>
+          </property>
+          <property name="autoDefault">
+           <bool>false</bool>
+          </property>
+          <property name="default">
+           <bool>false</bool>
+          </property>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tab_2">
+      <attribute name="title">
+       <string>总帐</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item row="0" column="0">
+        <widget class="QWidget" name="widget_2" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#widget_2
+{
+	background-color: rgb(255, 255, 255);
+}</string>
+         </property>
+         <widget class="QPushButton" name="pushButton_2">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>10</y>
+            <width>120</width>
+            <height>30</height>
+           </rect>
+          </property>
+          <property name="layoutDirection">
+           <enum>Qt::RightToLeft</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton
+{
+	background-color: rgb(255,255, 255); /* 设置背景颜色为红色 */
+	border: 1px solid #e3e3e3; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+	text-align: left;
+	padding: 10px; 
+	padding-left: 10px; 
+}
+
+QPushButton:hover
+{
+	background-color: rgb(216,216, 216); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}
+
+QPushButton:pressed 
+{
+	background-color: rgb(199,199, 199); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>PushButton</string>
+          </property>
+          <property name="icon">
+           <iconset>
+            <normalon>:/skin/image/CertificateImg/xljt.png</normalon>
+           </iconset>
+          </property>
+          <property name="iconSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QTableWidget" name="tableWidget_2">
+         <property name="minimumSize">
+          <size>
+           <width>850</width>
+           <height>0</height>
+          </size>
+         </property>
+         <property name="horizontalScrollBarPolicy">
+          <enum>Qt::ScrollBarAlwaysOff</enum>
+         </property>
+         <property name="showGrid">
+          <bool>true</bool>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="cornerButtonEnabled">
+          <bool>true</bool>
+         </property>
+         <attribute name="horizontalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <attribute name="horizontalHeaderDefaultSectionSize">
+          <number>156</number>
+         </attribute>
+         <attribute name="horizontalHeaderHighlightSections">
+          <bool>true</bool>
+         </attribute>
+         <attribute name="verticalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>科目</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>日期</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>摘要</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>借方金额</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>贷方金额</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>方向</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>余额</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tab_3">
+      <attribute name="title">
+       <string>科目余额表</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_4">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item row="0" column="0">
+        <widget class="QWidget" name="widget_3" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>50</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">#widget_3
+{
+	background-color: rgb(255, 255, 255);
+}</string>
+         </property>
+         <widget class="QPushButton" name="pushButton_3">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>10</y>
+            <width>120</width>
+            <height>30</height>
+           </rect>
+          </property>
+          <property name="layoutDirection">
+           <enum>Qt::RightToLeft</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton
+{
+	background-color: rgb(255,255, 255); /* 设置背景颜色为红色 */
+	border: 1px solid #e3e3e3; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+	text-align: left;
+	padding: 10px; 
+	padding-left: 10px; 
+}
+
+QPushButton:hover
+{
+	background-color: rgb(216,216, 216); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}
+
+QPushButton:pressed 
+{
+	background-color: rgb(199,199, 199); /* 设置背景颜色为红色 */
+	border: 1px solid #c5c5c5; /* 设置边框为1像素宽的黑色实线 */
+	color: #333333; /* 设置文字颜色为白色 */
+}</string>
+          </property>
+          <property name="text">
+           <string>PushButton</string>
+          </property>
+          <property name="icon">
+           <iconset>
+            <normalon>:/skin/image/CertificateImg/xljt.png</normalon>
+           </iconset>
+          </property>
+          <property name="iconSize">
+           <size>
+            <width>12</width>
+            <height>12</height>
+           </size>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QTableWidget" name="tableWidget_3">
+         <property name="horizontalScrollBarPolicy">
+          <enum>Qt::ScrollBarAlwaysOff</enum>
+         </property>
+         <property name="showGrid">
+          <bool>true</bool>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="cornerButtonEnabled">
+          <bool>true</bool>
+         </property>
+         <attribute name="horizontalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <attribute name="horizontalHeaderDefaultSectionSize">
+          <number>154</number>
+         </attribute>
+         <attribute name="horizontalHeaderHighlightSections">
+          <bool>true</bool>
+         </attribute>
+         <attribute name="verticalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>科目</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>期初借方</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>期初贷方</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>本期借方</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>本期贷方</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>期末借方</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>期末贷方</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>

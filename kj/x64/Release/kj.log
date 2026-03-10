@@ -1,0 +1,54 @@
+﻿  Reading Qt configuration (D:/QtSourceCode/Qt5.14.2-static/bin/qmake)
+  Account.cpp
+  AccountFile.cpp
+  AccountingSubject.cpp
+  BooksOfAccounts.cpp
+  CityWid.cpp
+  ContractCreate.cpp
+  CreateCertificate.cpp
+  DateYM.cpp
+  GlobalObj.cpp
+  MyLineEdit.cpp
+  MyXml.cpp
+  qframelessdialog.cpp
+  qframelesshelper.cpp
+  qframelessmainwindow.cpp
+  qframelesswidget.cpp
+  qshadowhelper.cpp
+  QueryCertificate.cpp
+  ReportForms.cpp
+  Setting.cpp
+  SettleAccounts.cpp
+  SqliteObj.cpp
+  pugixml.cpp
+  UIChinaCity.cpp
+  kj.cpp
+  main.cpp
+E:\kj\kj\SqliteObj.cpp(185,44): warning C4477: “snprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“const TCHAR *”
+E:\kj\kj\SqliteObj.cpp(185,44): message : 请考虑在格式字符串中使用“%ls”
+E:\kj\kj\SqliteObj.cpp(185,44): message : 请考虑在格式字符串中使用“%lls”
+E:\kj\kj\SqliteObj.cpp(185,44): message : 请考虑在格式字符串中使用“%Ls”
+E:\kj\kj\SqliteObj.cpp(185,44): message : 请考虑在格式字符串中使用“%ws”
+  qrc_kj.cpp
+  qtvars_plugin_import.cpp
+  moc_kj.cpp
+  moc_ContractCreate.cpp
+  moc_DateYM.cpp
+  moc_qframelessdialog.cpp
+  moc_qframelesshelper.cpp
+  moc_qframelessmainwindow.cpp
+  moc_qframelesswidget.cpp
+  moc_qshadowhelper.cpp
+  moc_Setting.cpp
+  moc_BooksOfAccounts.cpp
+  moc_CityWid.cpp
+  moc_Account.cpp
+  moc_AccountingSubject.cpp
+  moc_AccountFile.cpp
+  moc_CreateCertificate.cpp
+  moc_MyLineEdit.cpp
+  moc_QueryCertificate.cpp
+  moc_ReportForms.cpp
+  moc_SettleAccounts.cpp
+  moc_UIChinaCity.cpp
+  kj.vcxproj -> E:\kj\x64\Release\kj.exe

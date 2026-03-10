@@ -1,0 +1,382 @@
+QLabel#label_logo
+{
+	image: url(:/skin/image/logo.png);
+}
+
+QLabel#label_title
+{
+	font-size:15px;
+	font-weight:bold;
+	color:#FFFFFF;
+}
+
+
+QWidget#widget_titleBar QLabel
+{
+	color:#FFFFFF;
+}
+
+QWidget#widget_titleBar
+{
+	background:#22cb64;
+}
+
+QWidget#widget_client
+{
+	border: 1px solid #22cb64;
+	border-top: none;
+	background:#FFFFFF;
+}
+
+/*
+.QPushButton
+{
+	border-style: none;
+	border: 0px;
+	color: #FFFFFF;
+	padding: 5px;
+	border-radius:5px;
+	background: #22cb64;
+}
+
+.QPushButton:hover
+{
+	background: #47d679
+}
+
+.QPushButton:pressed
+{
+	background: #13a34f;
+}
+
+.QPushButton[focusPolicy="0"]
+{
+	border-style: none;
+	border: 0px;
+	color: #FFFFFF;
+	padding: 0px;
+	border-radius:3px;
+	background: #22cb64;
+}
+*/
+
+/********** 白色 **********/
+QPushButton[type="white_minsize"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/white/min_size.png);
+}
+
+QPushButton[type="white_maxsize"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/white/max_size.png);
+}
+
+QPushButton[type="white_close"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/white/close.png);
+}
+
+QPushButton[type="white_restore"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/white/restore.png);
+}
+
+/*鼠标悬浮绿色*/
+QPushButton[type="white_minsize"]:hover,
+QPushButton[type="white_maxsize"]:hover,
+QPushButton[type="white_restore"]:hover
+{
+	background:#47d679;
+	border-radius:0px;
+}
+
+/*鼠标按下深绿色*/
+QPushButton[type="white_minsize"]:pressed,
+QPushButton[type="white_maxsize"]:pressed,
+QPushButton[type="white_restore"]:pressed
+{
+	background:#13a34f;
+	border-radius:0px;
+}
+
+QPushButton[type="white_close"]:hover
+{
+	color:#ffffff;
+	background:#FF5439;/*红色*/
+	border-radius:0px;
+	border-image: url(:/skin/image/BorderBar/white/close.png);
+}
+
+QPushButton[type="white_close"]:pressed
+{
+	color:#ffffff;
+	background:#E04A32;/*深红色*/
+	border-radius:0px;
+	border-image: url(:/skin/image/BorderBar/white/close.png);
+}
+/********** 白色 **********/
+
+
+
+/********** 黑色 **********/
+QPushButton[type="black_minsize"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/black/min_size.png);
+}
+
+QPushButton[type="black_maxsize"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/black/max_size.png);
+}
+
+QPushButton[type="black_close"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/black/close.png);
+}
+
+QPushButton[type="black_restore"]
+{
+	color:#FFFFFF;
+	border-radius:0px;
+	border-style:none;
+	background:transparent;
+	border-image: url(:/skin/image/BorderBar/black/restore.png);
+}
+
+/*鼠标悬浮浅灰色*/
+QPushButton[type="black_minsize"]:hover,
+QPushButton[type="black_maxsize"]:hover,
+QPushButton[type="black_restore"]:hover
+{
+	background:#e5e5e5;
+	border-radius:0px;
+}
+
+/*鼠标按下深灰色*/
+QPushButton[type="black_minsize"]:pressed,
+QPushButton[type="black_maxsize"]:pressed,
+QPushButton[type="black_restore"]:pressed
+{
+	background:#cacacb;
+	border-radius:0px;
+}
+
+QPushButton[type="black_close"]:hover
+{
+	color:#ffffff;
+	background:#FF5439;/*红色*/
+	border-radius:0px;
+	border-image: url(:/skin/image/BorderBar/white/close.png);
+}
+
+QPushButton[type="black_close"]:pressed
+{
+	color:#ffffff;
+	background:#E04A32;/*深红色*/
+	border-radius:0px;
+	border-image: url(:/skin/image/BorderBar/white/close.png);
+}
+/********** 黑色 **********/
+
+
+
+
+/*垂直滚动条纵向的滚动条样式*/
+QScrollBar:vertical
+{
+    width:10px;
+    background:transparent;
+    margin:0px,0px,0px,0px;
+    padding-top:0px;
+    padding-bottom:0px;
+}
+
+ /*可滚动区域样式*/
+QScrollBar::handle:vertical
+{
+    width:10px;
+    /*滚动条默认样式*/
+    background:rgba(193, 193, 193,90%);
+    border-radius:4px;
+    min-height:20
+}
+
+ /*触摸或点击滚动条样式*/
+QScrollBar::handle:vertical:hover
+{
+    width:10px;
+    /*滚动条点击样式*/
+    background:rgba(120, 120, 120,100%);
+    border-radius:4px;
+    min-height:20;
+}
+
+QScrollBar::add-line:vertical
+{
+    height:0px;width:10px;
+    subcontrol-position:bottom;
+}
+
+QScrollBar::sub-line:vertical
+{
+    height:0px;width:10px;
+    subcontrol-position:top;
+}
+
+QScrollBar::add-page:vertical,QScrollBar::sub-page:vertical
+{
+    /*滚动条底色 灰色*/
+    background:#E8EAEF;
+    border-radius:4px;
+}
+
+/*
+    水平滚动条
+    水平的滚动条样式
+*/
+QScrollBar:horizontal
+{
+    height:10px;
+    background:transparent;
+    margin:0px,0px,0px,0px;
+    padding-left:0px;
+    padding-right:0px;
+    padding-bottom:0px;
+}
+
+ /*可滚动区域样式*/
+QScrollBar::handle:horizontal
+{
+    height:10px;
+    /*滚动条默认样式*/
+    background:rgba(193, 193, 193,90%);
+    border-radius:4px;
+    min-width:20
+}
+
+ /*触摸或点击滚动条样式*/
+QScrollBar::handle:horizontal:hover
+{
+    height:10px;
+    /*滚动条点击样式*/
+    background:rgba(120, 120, 120,100%);
+    border-radius:4px;
+    min-width:20;
+}
+
+QScrollBar::add-line:horizontal
+{
+    width:0px;height:10px;
+    subcontrol-position:bottom;
+}
+
+QScrollBar::sub-line:horizontal
+{
+    width:0px;height:10px;
+    subcontrol-position:top;
+}
+
+QScrollBar::add-page:horizontal,QScrollBar::sub-page:horizontal
+{
+    /*滚动条底色 灰色*/
+    background:#E8EAEF;
+    border-radius:4px;
+}
+
+/*组合框边框隐藏*/
+QGroupBox 
+{
+	border: 0;
+}
+
+/*输入框边框和样式*/
+QLineEdit
+{
+	border: 1px solid #dcdfe6;
+	padding-left: 10px; /* 设置左内边距 */
+    padding-right: 10px; /* 设置右内边距 */
+}
+
+/*日期*/
+QDateEdit
+{
+	border: 1px solid rgb(231, 231, 231);
+	background-color:white;
+	padding-left: 10px; /* 设置左内边距 */
+}
+
+QDateEdit::drop-down
+{
+	subcontrol-origin: padding;
+	subcontrol-position: top right;
+	width:30px;
+	border-top-right-radius: 3px;
+	border-bottom-right-radius: 3px;
+}
+
+QDateEdit::down-arrow
+{
+	border-image:url(:/skin/image/ComboBoxIcon.png);
+	width:10px;
+	height:5px;
+}
+
+QLineEdit:focus
+{
+	border: 1px solid #22cb64;
+	padding-left: 10px; /* 设置左内边距 */
+    padding-right: 10px; /* 设置右内边距 */
+}
+
+/*全局 QComboBox 样式*/
+QComboBox
+{
+	border: 1px solid rgb(231, 231, 231);
+	background-color:white;
+	padding-left: 10px; /* 设置左内边距 */
+}
+
+QComboBox::drop-down
+{
+	subcontrol-origin: padding;
+	subcontrol-position: top right;
+	width:30px;
+	border-top-right-radius: 3px;
+	border-bottom-right-radius: 3px;
+}
+
+QComboBox::down-arrow
+{
+	border-image:url(:/skin/image/ComboBoxIcon.png);
+	width:10px;
+	height:5px;
+	
+}
